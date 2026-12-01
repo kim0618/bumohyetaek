@@ -1,4 +1,5 @@
 import type { ContentItem } from '@/types/content';
+import { siteConfig } from '@/config/siteConfig';
 
 const article: ContentItem = {
   slug: 'caregiver-certification',
@@ -110,6 +111,19 @@ const article: ContentItem = {
     '이 글은 2026년 4월 기준으로 작성되었으며 교육 시간과 비용은 기관·지역에 따라 다를 수 있습니다. 최신 시험 일정과 자격 기준은 한국보건의료인국가시험원(www.kuksiwon.or.kr)에서 확인하세요.',
 
   relatedSlugs: ['care-service-selection-guide', 'home-visiting-care', 'dementia-care-center'],
+
+  relatedCalculator: {
+    brand: siteConfig.calculatorSiteName,
+    name: '시급·일급 변환 계산기',
+    url: 'https://www.jptcalc.kr/calc/salary/hourly-wage/',
+    openMode: 'new-tab',
+    category: 'finance',
+    crossSiteTrackingKey: 'guide-caregiver-certification',
+  },
+  calculatorCTA: {
+    text: '요양보호사 시급으로 일급·월급 환산해보기',
+    subText: `${siteConfig.calculatorSiteName} · 무료`,
+  },
 };
 
 export default article;

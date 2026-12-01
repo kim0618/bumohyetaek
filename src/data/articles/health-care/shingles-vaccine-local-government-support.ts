@@ -1,4 +1,5 @@
 import type { ContentItem } from '@/types/content';
+import { siteConfig } from '@/config/siteConfig';
 
 const article: ContentItem = {
   slug: 'shingles-vaccine-local-government-support',
@@ -151,6 +152,19 @@ const article: ContentItem = {
     'senior-discount-legal-support-guide',
     'low-income-benefit-comparison-guide',
   ],
+
+  relatedCalculator: {
+    brand: siteConfig.calculatorSiteName,
+    name: '만 나이 계산기',
+    url: 'https://www.jptcalc.kr/calc/date/age/',
+    openMode: 'new-tab',
+    category: 'finance',
+    crossSiteTrackingKey: 'guide-shingles-vaccine-local-government-support',
+  },
+  calculatorCTA: {
+    text: '부모님 만 나이 확인해보기',
+    subText: `${siteConfig.calculatorSiteName} · 무료`,
+  },
 };
 
 export default article;

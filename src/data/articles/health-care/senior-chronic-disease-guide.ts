@@ -1,4 +1,5 @@
 import type { ContentItem } from '@/types/content';
+import { siteConfig } from '@/config/siteConfig';
 
 const article: ContentItem = {
   slug: 'senior-chronic-disease-guide',
@@ -273,6 +274,19 @@ const article: ContentItem = {
 
   cautionNote:
     '이 글은 2026년 7월 기준 질병관리청·국민건강보험공단·관련 학회 자료를 바탕으로 작성되었습니다. 진단 기준과 건강보험 급여 범위는 개인 건강 상태와 검사 수치에 따라 달라질 수 있으므로, 정확한 내용은 담당 의사 또는 ☎ 1577-1000(국민건강보험공단)에서 확인하세요.',
+
+  relatedCalculator: {
+    brand: siteConfig.calculatorSiteName,
+    name: 'BMI 계산기',
+    url: 'https://www.jptcalc.kr/calc/health/bmi/',
+    openMode: 'new-tab',
+    category: 'health',
+    crossSiteTrackingKey: 'guide-senior-chronic-disease-guide',
+  },
+  calculatorCTA: {
+    text: '부모님 BMI 확인해보기',
+    subText: `${siteConfig.calculatorSiteName} · 무료`,
+  },
 };
 
 export default article;

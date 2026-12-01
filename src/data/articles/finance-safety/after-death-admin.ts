@@ -1,4 +1,5 @@
 import type { ContentItem } from '@/types/content';
+import { siteConfig } from '@/config/siteConfig';
 
 const article: ContentItem = {
   slug: 'after-death-admin',
@@ -130,6 +131,19 @@ const article: ContentItem = {
     '이 글은 일반적인 안내를 목적으로 합니다. 상속 관련 기한과 절차는 개인 상황에 따라 다를 수 있으므로 세무사·법무사 또는 법률구조공단(132)에 상담하는 것을 권장합니다.',
 
   relatedSlugs: ['funeral-preparation-guide', 'survivor-pension'],
+
+  relatedCalculator: {
+    brand: siteConfig.calculatorSiteName,
+    name: '상속세 계산기',
+    url: 'https://www.jptcalc.kr/calc/realestate/inheritance/',
+    openMode: 'new-tab',
+    category: 'finance',
+    crossSiteTrackingKey: 'guide-after-death-admin',
+  },
+  calculatorCTA: {
+    text: '예상 상속세 계산해보기',
+    subText: `${siteConfig.calculatorSiteName} · 무료`,
+  },
 };
 
 export default article;

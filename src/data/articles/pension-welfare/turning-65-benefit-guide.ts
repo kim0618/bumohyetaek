@@ -1,4 +1,5 @@
 import type { ContentItem } from '@/types/content';
+import { siteConfig } from '@/config/siteConfig';
 
 const article: ContentItem = {
   slug: 'turning-65-benefit-guide',
@@ -59,6 +60,10 @@ const article: ContentItem = {
     openMode: 'new-tab',
     category: 'finance',
     crossSiteTrackingKey: 'guide-turning-65-benefit',
+  },
+  calculatorCTA: {
+    text: '부모님 만 나이 확인해보기 (65세 기준)',
+    subText: `${siteConfig.calculatorSiteName} · 무료`,
   },
 
   sections: [

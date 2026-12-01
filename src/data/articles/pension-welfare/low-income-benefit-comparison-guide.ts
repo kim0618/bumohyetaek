@@ -1,4 +1,5 @@
 import type { ContentItem } from '@/types/content';
+import { siteConfig } from '@/config/siteConfig';
 
 const article: ContentItem = {
   slug: 'low-income-benefit-comparison-guide',
@@ -274,6 +275,19 @@ const article: ContentItem = {
     '이 글은 2026년 11월 기준 차상위계층·장애인 등록·섬여행지원금 제도를 바탕으로 작성되었습니다. 고유가 피해지원금은 2026년 8월 31일자로, 섬여행지원금 2026년 사업은 11월 4일로 종료되었습니다. 소득 기준, 지급액, 신청 기간은 매년 또는 사업별로 변경되므로 정확한 내용은 보건복지상담센터(☎ 129), 복지로(bokjiro.go.kr) 또는 각 제도별 공식 홈페이지에서 확인하세요.',
 
   relatedSlugs: ['basic-livelihood-benefit', 'support-obligation-standard', 'medical-aid-system'],
+
+  relatedCalculator: {
+    brand: siteConfig.calculatorSiteName,
+    name: '기초연금 수급 판정 계산기',
+    url: 'https://www.jptcalc.kr/calc/pension-welfare/basic-pension/',
+    openMode: 'new-tab',
+    category: 'pension',
+    crossSiteTrackingKey: 'guide-low-income-benefit-comparison-guide',
+  },
+  calculatorCTA: {
+    text: '기초연금 수급 자격 확인해보기',
+    subText: `${siteConfig.calculatorSiteName} · 무료`,
+  },
 };
 
 export default article;

@@ -1,4 +1,5 @@
 import type { ContentItem } from '@/types/content';
+import { siteConfig } from '@/config/siteConfig';
 
 const article: ContentItem = {
   slug: 'senior-job-2027-recruitment-guide',
@@ -146,6 +147,19 @@ const article: ContentItem = {
       body: '접수는 지금입니다. 기초연금을 받는 65세 이상이면 공익활동(월 29만 원), 경력이 있고 월 60시간을 감당할 수 있으면 역량활용(월 최대 77만 원, 주휴수당 포함)을 보세요. 생계급여 수급자, 직장가입자, 장기요양 등급 판정자, 다른 일자리사업 2개 이상 참여자는 제외될 수 있습니다. 날짜와 금액은 우리 동네 공고로 최종 확인하세요.',
     },
   ],
+
+  relatedCalculator: {
+    brand: siteConfig.calculatorSiteName,
+    name: '만 나이 계산기',
+    url: 'https://www.jptcalc.kr/calc/date/age/',
+    openMode: 'new-tab',
+    category: 'finance',
+    crossSiteTrackingKey: 'guide-senior-job-2027-recruitment-guide',
+  },
+  calculatorCTA: {
+    text: '신청 나이 기준 확인해보기',
+    subText: `${siteConfig.calculatorSiteName} · 무료`,
+  },
 };
 
 export default article;

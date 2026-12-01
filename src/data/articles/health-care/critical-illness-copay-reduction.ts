@@ -1,4 +1,5 @@
 import type { ContentItem } from '@/types/content';
+import { siteConfig } from '@/config/siteConfig';
 
 const article: ContentItem = {
   slug: 'critical-illness-copay-reduction',
@@ -40,6 +41,10 @@ const article: ContentItem = {
     openMode: 'new-tab',
     category: 'finance',
     crossSiteTrackingKey: 'guide-critical-illness-copay-reduction',
+  },
+  calculatorCTA: {
+    text: '의료비 세액공제 계산해보기',
+    subText: `${siteConfig.calculatorSiteName} · 무료`,
   },
 
   sections: [

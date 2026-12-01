@@ -1,4 +1,5 @@
 import type { ContentItem } from '@/types/content';
+import { siteConfig } from '@/config/siteConfig';
 
 const article: ContentItem = {
   slug: 'senior-checkup-surgery-guide',
@@ -247,6 +248,19 @@ const article: ContentItem = {
 
   cautionNote:
     '이 글은 2026년 국민건강보험공단·국가암정보센터 안내와 건강보험심사평가원 급여 기준을 바탕으로 작성되었습니다. 검진 대상 기준, 암검진 주기, 수술 급여 기준과 본인부담상한액은 매년 변경될 수 있으므로 국민건강보험공단(1577-1000) 또는 건강iN에서 최신 정보를 확인하시기 바랍니다. 수술 결정은 담당 의사의 종합 판단이 가장 중요하며, 이 글의 비용은 일반적 참고용으로 개인 상황에 따라 다릅니다.',
+
+  relatedCalculator: {
+    brand: siteConfig.calculatorSiteName,
+    name: '건강검진 수치 판정 계산기',
+    url: 'https://www.jptcalc.kr/calc/health/checkup-result/',
+    openMode: 'new-tab',
+    category: 'health',
+    crossSiteTrackingKey: 'guide-senior-checkup-surgery-guide',
+  },
+  calculatorCTA: {
+    text: '건강검진 수치 판정해보기',
+    subText: `${siteConfig.calculatorSiteName} · 무료`,
+  },
 };
 
 export default article;

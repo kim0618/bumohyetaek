@@ -1,4 +1,5 @@
 import type { ContentItem } from '@/types/content';
+import { siteConfig } from '@/config/siteConfig';
 
 const article: ContentItem = {
   slug: 'medical-aid-system',
@@ -138,6 +139,19 @@ const article: ContentItem = {
     '의료급여 기준과 본인 부담금은 변경될 수 있습니다. 정확한 내용은 주민센터 또는 보건복지상담센터(129)에 문의하세요.',
 
   relatedSlugs: ['basic-livelihood-benefit', 'health-insurance-limit', 'medical-aid-type2-copay-cap'],
+
+  relatedCalculator: {
+    brand: siteConfig.calculatorSiteName,
+    name: '기초연금 수급 판정 계산기',
+    url: 'https://www.jptcalc.kr/calc/pension-welfare/basic-pension/',
+    openMode: 'new-tab',
+    category: 'pension',
+    crossSiteTrackingKey: 'guide-medical-aid-system',
+  },
+  calculatorCTA: {
+    text: '부모님 기초연금 수급 가능성도 확인해보기',
+    subText: `${siteConfig.calculatorSiteName} · 무료`,
+  },
 };
 
 export default article;

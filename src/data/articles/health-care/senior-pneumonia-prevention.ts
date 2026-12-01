@@ -1,4 +1,5 @@
 import type { ContentItem } from '@/types/content';
+import { siteConfig } from '@/config/siteConfig';
 
 const article: ContentItem = {
   slug: 'senior-pneumonia-prevention',
@@ -138,6 +139,19 @@ const article: ContentItem = {
     '이 글은 의학적 조언을 대체하지 않으며, 폐렴 증상이 의심되면 반드시 의료기관을 방문하세요. 백신 접종 및 건강보험 급여 기준은 변경될 수 있습니다.',
 
   relatedSlugs: ['critical-illness-copay-reduction', 'senior-hearing-aid', 'senior-knee-surgery', 'senior-assistive-device', 'shingles-vaccine-local-government-support'],
+
+  relatedCalculator: {
+    brand: siteConfig.calculatorSiteName,
+    name: '만 나이 계산기',
+    url: 'https://www.jptcalc.kr/calc/date/age/',
+    openMode: 'new-tab',
+    category: 'finance',
+    crossSiteTrackingKey: 'guide-senior-pneumonia-prevention',
+  },
+  calculatorCTA: {
+    text: '부모님 만 나이 확인해보기 (65세 기준)',
+    subText: `${siteConfig.calculatorSiteName} · 무료`,
+  },
 };
 
 export default article;

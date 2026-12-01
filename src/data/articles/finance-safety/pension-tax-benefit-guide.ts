@@ -1,4 +1,5 @@
 import type { ContentItem } from '@/types/content';
+import { siteConfig } from '@/config/siteConfig';
 
 const article: ContentItem = {
   slug: 'pension-tax-benefit-guide',
@@ -178,6 +179,19 @@ const article: ContentItem = {
     '이 글은 2026년 7월 기준으로 작성되었습니다. 세액공제율과 납입 한도, 과세 방식은 세법 개정에 따라 변경될 수 있으며 개인 소득 구성과 연금 종류에 따라 유리한 방법이 달라지므로 국세청 홈택스 또는 세무사 상담을 통해 정확한 내용을 확인하세요.',
 
   relatedSlugs: ['irp-pension-savings-comparison', 'retirement-pension-irp', 'medical-expense-deduction'],
+
+  relatedCalculator: {
+    brand: siteConfig.calculatorSiteName,
+    name: '연금소득세 계산기',
+    url: 'https://www.jptcalc.kr/calc/pension-welfare/pension-tax/',
+    openMode: 'new-tab',
+    category: 'pension',
+    crossSiteTrackingKey: 'guide-pension-tax-benefit-guide',
+  },
+  calculatorCTA: {
+    text: '연금소득세 계산해보기',
+    subText: `${siteConfig.calculatorSiteName} · 무료`,
+  },
 };
 
 export default article;

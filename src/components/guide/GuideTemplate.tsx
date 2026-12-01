@@ -109,8 +109,8 @@ export default function GuideTemplate({ item, relatedArticles, relatedDownloads 
           </div>
         )}
 
-        {/* ── 4. 계산기 CTA - calculator 템플릿 전용 상단 노출 (bar) ── */}
-        {isCalculatorTemplate && hasCalculator && (
+        {/* ── 4. 계산기 CTA 상단 노출 (bar) - 2026-12-01부터 모든 템플릿(글 끝 box만으로는 거의 안 보여서, 90일 클릭 약 24건) ── */}
+        {hasCalculator && (
           <div className="mb-8">
             <CalculatorCTABox
               calculator={item.relatedCalculator!}

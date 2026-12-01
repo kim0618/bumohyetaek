@@ -1,4 +1,5 @@
 import type { ContentItem } from '@/types/content';
+import { siteConfig } from '@/config/siteConfig';
 
 const article: ContentItem = {
   slug: 'funeral-preparation-guide',
@@ -116,6 +117,19 @@ const article: ContentItem = {
     '이 글은 2026년 기준으로 작성되었습니다. 장제급여 금액, 사망신고 절차는 변경될 수 있으며 지자체마다 다를 수 있습니다. 구체적인 사항은 주민센터 또는 해당 기관에 문의하세요.',
 
   relatedSlugs: ['senior-expense-review-guide', 'survivor-pension', 'inheritance-gift-planning', 'dementia-inheritance-protection-guide'],
+
+  relatedCalculator: {
+    brand: siteConfig.calculatorSiteName,
+    name: '상속세 계산기',
+    url: 'https://www.jptcalc.kr/calc/realestate/inheritance/',
+    openMode: 'new-tab',
+    category: 'finance',
+    crossSiteTrackingKey: 'guide-funeral-preparation-guide',
+  },
+  calculatorCTA: {
+    text: '예상 상속세 계산해보기',
+    subText: `${siteConfig.calculatorSiteName} · 무료`,
+  },
 };
 
 export default article;

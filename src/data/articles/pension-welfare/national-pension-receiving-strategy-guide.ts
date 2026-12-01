@@ -1,4 +1,5 @@
 import type { ContentItem } from '@/types/content';
+import { siteConfig } from '@/config/siteConfig';
 
 const article: ContentItem = {
   slug: 'national-pension-receiving-strategy-guide',
@@ -384,6 +385,19 @@ const article: ContentItem = {
     '이 글은 2026년 7월 기준으로 작성했고, 2026년 11월 24일 국민연금법·기초연금법과 각 시행령 원문으로 다시 확인했습니다. 보험료율, 기준연금액, 소득 기준 등은 매년 변경될 수 있으므로 정확한 개인별 내용은 국민연금공단(☎ 1355), 국민건강보험공단(☎ 1577-1000), 국세청(☎ 126) 또는 거주지 주민센터·정부민원안내콜센터(☎ 110)에서 확인하세요.',
 
   relatedSlugs: ['national-pension-timing', 'national-pension-break-even', 'basic-pension-application'],
+
+  relatedCalculator: {
+    brand: siteConfig.calculatorSiteName,
+    name: '국민연금 수령액 계산기',
+    url: 'https://www.jptcalc.kr/calc/pension-welfare/national-pension/',
+    openMode: 'new-tab',
+    category: 'pension',
+    crossSiteTrackingKey: 'guide-national-pension-receiving-strategy-guide',
+  },
+  calculatorCTA: {
+    text: '국민연금 예상 수령액 계산해보기',
+    subText: `${siteConfig.calculatorSiteName} · 무료`,
+  },
 };
 
 export default article;

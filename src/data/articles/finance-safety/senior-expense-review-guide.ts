@@ -1,4 +1,5 @@
 import type { ContentItem } from '@/types/content';
+import { siteConfig } from '@/config/siteConfig';
 
 const article: ContentItem = {
   slug: 'senior-expense-review-guide',
@@ -327,6 +328,19 @@ const article: ContentItem = {
 
   cautionNote:
     '이 글은 2026년 기준으로 작성되었습니다. 건강보험료율(7.19%)과 재산 점수당 단가(211.5원), 긴급복지·재난적 의료비 지원 기준, 상조 해약환급금 산정기준 등은 매년 변경될 수 있으므로 정확한 내용은 국민건강보험공단(☎ 1577-1000), 보건복지콜센터(☎ 129), 1372 소비자상담센터 등 각 기관에 문의해 확인하시기 바랍니다. 보험·상조 해지는 되돌릴 수 없으니 전문 상담 후 신중히 결정하세요.',
+
+  relatedCalculator: {
+    brand: siteConfig.calculatorSiteName,
+    name: '의료비 세액공제 계산기',
+    url: 'https://www.jptcalc.kr/calc/tax/medical-expense/',
+    openMode: 'new-tab',
+    category: 'finance',
+    crossSiteTrackingKey: 'guide-senior-expense-review-guide',
+  },
+  calculatorCTA: {
+    text: '부모님 의료비 세액공제 계산해보기',
+    subText: `${siteConfig.calculatorSiteName} · 무료`,
+  },
 };
 
 export default article;

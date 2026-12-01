@@ -1,4 +1,5 @@
 import type { ContentItem } from '@/types/content';
+import { siteConfig } from '@/config/siteConfig';
 
 const article: ContentItem = {
   slug: 'dementia-inheritance-protection-guide',
@@ -247,6 +248,19 @@ const article: ContentItem = {
     '이 글은 2026년 7월 기준 민법·상속세법과 성년후견 제도를 바탕으로 작성되었습니다. 실제 신청·상담은 개인 상황에 따라 절차가 달라질 수 있으니 대법원(scourt.go.kr), 국세청(☎ 126) 또는 대한법률구조공단(☎ 132)에 문의해 정확한 안내를 받으세요.',
 
   relatedSlugs: ['dementia-financial-management', 'power-of-attorney', 'inheritance-gift-planning'],
+
+  relatedCalculator: {
+    brand: siteConfig.calculatorSiteName,
+    name: '상속세 계산기',
+    url: 'https://www.jptcalc.kr/calc/realestate/inheritance/',
+    openMode: 'new-tab',
+    category: 'finance',
+    crossSiteTrackingKey: 'guide-dementia-inheritance-protection-guide',
+  },
+  calculatorCTA: {
+    text: '예상 상속세 계산해보기',
+    subText: `${siteConfig.calculatorSiteName} · 무료`,
+  },
 };
 
 export default article;

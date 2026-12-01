@@ -1,4 +1,5 @@
 import type { ContentItem } from '@/types/content';
+import { siteConfig } from '@/config/siteConfig';
 
 const article: ContentItem = {
   slug: 'dementia-care-center',
@@ -127,6 +128,19 @@ const article: ContentItem = {
     '이 글은 2026년 기준 정보를 바탕으로 작성되었습니다. 치매안심센터 운영 시간과 제공 서비스는 지역에 따라 다를 수 있으니 방문 전 해당 센터에 확인하시기 바랍니다.',
 
   relatedSlugs: ['dementia-family-action-plan', 'long-term-care-grade', 'senior-checkup-surgery-guide', 'dementia-financial-management'],
+
+  relatedCalculator: {
+    brand: siteConfig.calculatorSiteName,
+    name: '장기요양 본인부담금 계산기',
+    url: 'https://www.jptcalc.kr/calc/pension-welfare/long-term-care/',
+    openMode: 'new-tab',
+    category: 'pension',
+    crossSiteTrackingKey: 'guide-dementia-care-center',
+  },
+  calculatorCTA: {
+    text: '장기요양 본인부담금 계산해보기',
+    subText: `${siteConfig.calculatorSiteName} · 무료`,
+  },
 };
 
 export default article;

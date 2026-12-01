@@ -1,4 +1,5 @@
 import type { ContentItem } from '@/types/content';
+import { siteConfig } from '@/config/siteConfig';
 
 const article: ContentItem = {
   slug: 'energy-voucher-winter-use-guide',
@@ -135,6 +136,19 @@ const article: ContentItem = {
 
   cautionNote:
     '이 글은 2026년 11월 19일 한국에너지공단 에너지바우처 누리집의 2026년도 안내와 에너지법 조문을 기준으로 했습니다. 세부 자격과 지원 기준은 사업 지침에 따라 달라질 수 있어 신청 전 주민센터나 ☎ 1600-3190에서 확인하시기 바랍니다.',
+
+  relatedCalculator: {
+    brand: siteConfig.calculatorSiteName,
+    name: 'D-day 계산기',
+    url: 'https://www.jptcalc.kr/calc/date/dday/',
+    openMode: 'new-tab',
+    category: 'finance',
+    crossSiteTrackingKey: 'guide-energy-voucher-winter-use-guide',
+  },
+  calculatorCTA: {
+    text: '사용 기한까지 남은 날 계산해보기',
+    subText: `${siteConfig.calculatorSiteName} · 무료`,
+  },
 };
 
 export default article;

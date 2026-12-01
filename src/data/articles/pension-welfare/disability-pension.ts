@@ -1,4 +1,5 @@
 import type { ContentItem } from '@/types/content';
+import { siteConfig } from '@/config/siteConfig';
 
 const article: ContentItem = {
   slug: 'disability-pension',
@@ -138,6 +139,18 @@ const article: ContentItem = {
 
   relatedSlugs: ['low-income-benefit-comparison-guide', 'basic-pension-application', 'basic-livelihood-benefit', 'special-transport-eligibility-guide'],
 
+  relatedCalculator: {
+    brand: siteConfig.calculatorSiteName,
+    name: '기초연금 수급 판정 계산기',
+    url: 'https://www.jptcalc.kr/calc/pension-welfare/basic-pension/',
+    openMode: 'new-tab',
+    category: 'pension',
+    crossSiteTrackingKey: 'guide-disability-pension',
+  },
+  calculatorCTA: {
+    text: '기초연금 수급 자격 확인해보기',
+    subText: `${siteConfig.calculatorSiteName} · 무료`,
+  },
 };
 
 export default article;

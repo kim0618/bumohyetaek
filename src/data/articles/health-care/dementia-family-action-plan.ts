@@ -1,4 +1,5 @@
 import type { ContentItem } from '@/types/content';
+import { siteConfig } from '@/config/siteConfig';
 
 const article: ContentItem = {
   slug: 'dementia-family-action-plan',
@@ -129,6 +130,19 @@ const article: ContentItem = {
     '치매 지원 제도와 신청 기준은 연도별로 변경될 수 있습니다. 이용 전 치매 상담 콜(☎ 1899-9988) 또는 치매안심센터에서 최신 내용을 확인하세요.',
 
   relatedSlugs: ['dementia-care-center', 'dementia-family-respite', 'parent-care-preparation-guide', 'dementia-inheritance-protection-guide', 'dementia-financial-management'],
+
+  relatedCalculator: {
+    brand: siteConfig.calculatorSiteName,
+    name: '장기요양 본인부담금 계산기',
+    url: 'https://www.jptcalc.kr/calc/pension-welfare/long-term-care/',
+    openMode: 'new-tab',
+    category: 'pension',
+    crossSiteTrackingKey: 'guide-dementia-family-action-plan',
+  },
+  calculatorCTA: {
+    text: '장기요양 본인부담금 계산해보기',
+    subText: `${siteConfig.calculatorSiteName} · 무료`,
+  },
 };
 
 export default article;

@@ -1,4 +1,5 @@
 import type { ContentItem } from '@/types/content';
+import { siteConfig } from '@/config/siteConfig';
 
 const article: ContentItem = {
   slug: 'retirement-preparation-checklist-guide',
@@ -363,6 +364,19 @@ const article: ContentItem = {
 
   cautionNote:
     '이 글은 2026년 7월 기준으로 작성되었습니다. 국민연금 수령 나이·보험료율, 건강보험 임의계속가입·피부양자 기준, 기초연금 금액, 노인 일자리 활동비는 정책 개정에 따라 매년 바뀔 수 있습니다. 개인 상황별 정확한 내용은 국민연금공단(☎ 1355), 국민건강보험공단(☎ 1577-1000), 보건복지상담센터(☎ 129)에서 확인하시기 바랍니다.',
+
+  relatedCalculator: {
+    brand: siteConfig.calculatorSiteName,
+    name: '지역가입자 건강보험료 계산기',
+    url: 'https://www.jptcalc.kr/calc/tax/regional-health-insurance/',
+    openMode: 'new-tab',
+    category: 'finance',
+    crossSiteTrackingKey: 'guide-retirement-preparation-checklist-guide',
+  },
+  calculatorCTA: {
+    text: '퇴직 후 지역가입자 건강보험료 계산해보기',
+    subText: `${siteConfig.calculatorSiteName} · 무료`,
+  },
 };
 
 export default article;

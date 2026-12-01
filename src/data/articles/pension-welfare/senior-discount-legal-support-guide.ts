@@ -1,4 +1,5 @@
 import type { ContentItem } from '@/types/content';
+import { siteConfig } from '@/config/siteConfig';
 
 const article: ContentItem = {
   slug: 'senior-discount-legal-support-guide',
@@ -293,6 +294,19 @@ const article: ContentItem = {
 
   cautionNote:
     '이 글은 2026년 상반기 발표 자료를 바탕으로 작성했고, 전기·도시가스 감면과 법률구조 내용은 2026년 11월 한국전력·한국가스공사·대한법률구조공단 안내로 다시 확인했습니다. 경로우대·공공요금 감면 기준은 지자체·기관별로 다를 수 있고, 국민연금-기초연금 감액 시뮬레이션은 2026년 기준연금액(349,700원)을 적용한 단독 가구 근사치입니다. 법률지원 대상 기준도 변경될 수 있으니 정확한 내용은 보건복지상담센터(☎ 129), 국민연금공단(☎ 1355), 대한법률구조공단(☎ 132)에 확인하세요.',
+
+  relatedCalculator: {
+    brand: siteConfig.calculatorSiteName,
+    name: '국민연금 수령액 계산기',
+    url: 'https://www.jptcalc.kr/calc/pension-welfare/national-pension/',
+    openMode: 'new-tab',
+    category: 'pension',
+    crossSiteTrackingKey: 'guide-senior-discount-legal-support-guide',
+  },
+  calculatorCTA: {
+    text: '국민연금 예상 수령액 계산해보기',
+    subText: `${siteConfig.calculatorSiteName} · 무료`,
+  },
 };
 
 export default article;

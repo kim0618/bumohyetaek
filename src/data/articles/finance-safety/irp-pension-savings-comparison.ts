@@ -52,6 +52,10 @@ const article: ContentItem = {
     category: 'pension',
     crossSiteTrackingKey: 'guide-irp-pension-savings-comparison',
   },
+  calculatorCTA: {
+    text: '연금소득세 계산해보기',
+    subText: `${siteConfig.calculatorSiteName} · 무료`,
+  },
 
   sections: [
     {

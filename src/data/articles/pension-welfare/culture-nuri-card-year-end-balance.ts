@@ -1,4 +1,5 @@
 import type { ContentItem } from '@/types/content';
+import { siteConfig } from '@/config/siteConfig';
 
 const article: ContentItem = {
   slug: 'culture-nuri-card-year-end-balance',
@@ -134,6 +135,19 @@ const article: ContentItem = {
     '이 글은 2026년 11월 17일 문화누리카드 누리집 공지와 자주 묻는 질문(2026년 사업 기준, 2025년 12월 작성)을 바탕으로 했습니다. 마감일과 가맹점 혜택은 지역 예산과 가맹점 사정에 따라 달라질 수 있으니 결제 전에 고객지원센터(☎ 1544-3412)나 가맹점에 조회해 보세요.',
 
   relatedSlugs: ['senior-culture-voucher', 'senior-travel-support', 'low-income-benefit-comparison-guide', 'basic-livelihood-benefit'],
+
+  relatedCalculator: {
+    brand: siteConfig.calculatorSiteName,
+    name: 'D-day 계산기',
+    url: 'https://www.jptcalc.kr/calc/date/dday/',
+    openMode: 'new-tab',
+    category: 'finance',
+    crossSiteTrackingKey: 'guide-culture-nuri-card-year-end-balance',
+  },
+  calculatorCTA: {
+    text: '12월 31일까지 남은 날 계산해보기',
+    subText: `${siteConfig.calculatorSiteName} · 무료`,
+  },
 };
 
 export default article;

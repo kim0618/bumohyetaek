@@ -1,4 +1,5 @@
 import type { ContentItem } from '@/types/content';
+import { siteConfig } from '@/config/siteConfig';
 
 const article: ContentItem = {
   slug: 'parent-care-preparation-guide',
@@ -290,6 +291,19 @@ const article: ContentItem = {
     '이 글은 2026년 7월 기준으로 작성되었으며 법적·의학적 조언을 대체하지 않습니다. 연명의료결정법·운전면허 기준·노인학대 지원 서비스는 변경될 수 있으므로 정확한 내용은 국립연명의료관리기관(☎ 1855-0075), 도로교통공단(☎ 1577-1120), 노인보호전문기관(☎ 1577-0199), 대한법률구조공단(☎ 132)에서 확인하세요.',
 
   relatedSlugs: ['dementia-family-action-plan', 'hospice-palliative-care', 'long-term-care-grade'],
+
+  relatedCalculator: {
+    brand: siteConfig.calculatorSiteName,
+    name: '장기요양 본인부담금 계산기',
+    url: 'https://www.jptcalc.kr/calc/pension-welfare/long-term-care/',
+    openMode: 'new-tab',
+    category: 'pension',
+    crossSiteTrackingKey: 'guide-parent-care-preparation-guide',
+  },
+  calculatorCTA: {
+    text: '장기요양 본인부담금 계산해보기',
+    subText: `${siteConfig.calculatorSiteName} · 무료`,
+  },
 };
 
 export default article;

@@ -1,4 +1,5 @@
 import type { ContentItem } from '@/types/content';
+import { siteConfig } from '@/config/siteConfig';
 
 const article: ContentItem = {
   slug: 'senior-transport-discount',
@@ -130,6 +131,19 @@ const article: ContentItem = {
     '할인율과 적용 범위는 철도·버스 운영사 및 지자체 정책에 따라 변경될 수 있으니 이용 전 해당 기관에 확인하시기 바랍니다.',
 
   relatedSlugs: ['senior-discount-legal-support-guide', 'basic-pension-application', 'special-transport-eligibility-guide'],
+
+  relatedCalculator: {
+    brand: siteConfig.calculatorSiteName,
+    name: '만 나이 계산기',
+    url: 'https://www.jptcalc.kr/calc/date/age/',
+    openMode: 'new-tab',
+    category: 'finance',
+    crossSiteTrackingKey: 'guide-senior-transport-discount',
+  },
+  calculatorCTA: {
+    text: '부모님 만 나이 확인해보기 (65세 기준)',
+    subText: `${siteConfig.calculatorSiteName} · 무료`,
+  },
 };
 
 export default article;

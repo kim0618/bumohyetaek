@@ -1,4 +1,5 @@
 import type { ContentItem } from '@/types/content';
+import { siteConfig } from '@/config/siteConfig';
 
 const article: ContentItem = {
   slug: 'retirement-asset-option-comparison-guide',
@@ -259,6 +260,19 @@ const article: ContentItem = {
     '이 글은 2026년 기준 정보를 바탕으로 작성되었습니다. 즉시연금보험의 수령액·세금·해지환급금은 가입 조건과 시점에 따라, 주택연금·농지연금의 가입 조건과 수령액은 정책 변경에 따라, 장기요양보험 수가와 실버타운 비용은 시설별로 달라질 수 있으므로 신청 전 금융감독원(☎ 1332), 주택금융공사(☎ 1688-8114), 농어촌공사(☎ 1577-7770), 건강보험공단(☎ 1577-1000) 또는 개별 시설에 직접 확인하시기 바랍니다.',
 
   relatedSlugs: ['housing-pension', 'farmland-pension', 'retirement-budget-planning'],
+
+  relatedCalculator: {
+    brand: siteConfig.calculatorSiteName,
+    name: '노후 생활비 계산기',
+    url: 'https://www.jptcalc.kr/calc/pension-welfare/retirement-living/',
+    openMode: 'new-tab',
+    category: 'pension',
+    crossSiteTrackingKey: 'guide-retirement-asset-option-comparison-guide',
+  },
+  calculatorCTA: {
+    text: '노후 생활비 계산해보기',
+    subText: `${siteConfig.calculatorSiteName} · 무료`,
+  },
 };
 
 export default article;
