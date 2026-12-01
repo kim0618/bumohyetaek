@@ -30,7 +30,7 @@ const article: ContentItem = {
 
   hubKey: ['health-checkup'],
 
-  relatedSlugs: ['senior-diabetes-management', 'senior-fall-prevention', 'senior-pneumonia-prevention'],
+  relatedSlugs: ['senior-diabetes-management', 'senior-fall-prevention', 'senior-pneumonia-prevention', 'shingles-vaccine-local-government-support'],
 
   officialSources: [
     {
