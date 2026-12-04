@@ -10,7 +10,7 @@ const article: ContentItem = {
   targetUser: 'both',
 
   createdAt: '2025-03-05',
-  updatedAt: '2026-11-13',
+  updatedAt: '2026-12-04',
   effectiveDate: '2026-01-01',
   reviewStatus: 'current',
 
@@ -57,7 +57,7 @@ const article: ContentItem = {
     {
       type: 'info',
       heading: '2026년 선정 기준',
-      body: '소득인정액이 기준 중위소득 48% 이하인 가구가 대상입니다. 1인 가구 기준 월 약 123만 원 이하(2026년 기준)이면 신청 자격이 됩니다. 재산도 소득으로 환산해 합산하므로, 정확한 수급 여부는 주민센터에서 확인하세요. 주거급여는 [[support-obligation-standard|부양의무자 기준]]이 없어 자녀 소득과 무관하게 신청할 수 있습니다.',
+      body: '소득인정액이 기준 중위소득 48% 이하인 가구가 대상입니다. 1인 가구 기준 월 약 123만 원 이하(2026년 기준, 2027년 1월부터 약 131만 원 이하)이면 신청 자격이 됩니다. 재산도 소득으로 환산해 합산하므로, 정확한 수급 여부는 주민센터에서 확인하세요. 주거급여는 [[support-obligation-standard|부양의무자 기준]]이 없어 자녀 소득과 무관하게 신청할 수 있습니다.',
     },
     {
       type: 'list',
