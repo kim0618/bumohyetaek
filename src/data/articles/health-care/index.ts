@@ -19,6 +19,8 @@ import seniorChronicDiseaseGuide from './senior-chronic-disease-guide';
 import seniorEmergencyHealthGuide from './senior-emergency-health-guide';
 import parentCarePreparationGuide from './parent-care-preparation-guide';
 import shingles from './shingles-vaccine-local-government-support';
+import nursingHospitalMonthlyCost from './nursing-hospital-monthly-cost-guide';
+import nursingCareIntegratedWard from './nursing-care-integrated-ward-guide';
 
 export const healthCareArticles: ContentItem[] = [
   dementiaCareCenter,
@@ -40,4 +42,6 @@ export const healthCareArticles: ContentItem[] = [
   seniorEmergencyHealthGuide,
   parentCarePreparationGuide,
   shingles,
+  nursingHospitalMonthlyCost,
+  nursingCareIntegratedWard,
 ];

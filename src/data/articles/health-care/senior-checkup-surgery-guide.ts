@@ -12,7 +12,7 @@ const article: ContentItem = {
   targetUser: 'both',
 
   createdAt: '2026-07-27',
-  updatedAt: '2026-11-04',
+  updatedAt: '2026-12-10',
   reviewStatus: 'current',
 
   summary:
@@ -29,7 +29,7 @@ const article: ContentItem = {
 
   tags: ['국가건강검진', '국가암검진', '노인수술', '백내장수술', '건강보험', '고령수술결정'],
   hubKey: ['health-checkup'],
-  relatedSlugs: ['critical-illness-copay-reduction', 'senior-knee-surgery', 'senior-hearing-aid'],
+  relatedSlugs: ['critical-illness-copay-reduction', 'senior-knee-surgery', 'senior-hearing-aid', 'nursing-care-integrated-ward-guide'],
 
   officialSources: [
     {
@@ -154,7 +154,7 @@ const article: ContentItem = {
     {
       type: 'tip',
       heading: '수술비 절감에 도움이 되는 제도',
-      body: '4대 수술 모두 건강보험이 적용됩니다. 수술·입원·재활 비용이 연간 일정 기준을 초과하면 [[health-insurance-limit|본인부담상한제]]로 초과분을 환급받을 수 있습니다. 소득 1분위 기준 연 90만원, 2~3분위 112만원, 4~5분위 173만원이 상한선으로 수술과 장기 재활이 겹치면 초과하는 경우가 많습니다. 퇴원 후 건강보험공단(☎ 1577-1000)에 사후 환급 신청을 챙기세요. 의료급여 수급 어르신은 본인부담 비율이 더 낮아 비용 절감 폭이 큽니다.',
+      body: '4대 수술 모두 건강보험이 적용됩니다. 수술·입원·재활 비용이 연간 일정 기준을 초과하면 [[health-insurance-limit|본인부담상한제]]로 초과분을 환급받을 수 있습니다. 소득 1분위 기준 연 90만원, 2~3분위 112만원, 4~5분위 173만원, 6~7분위 326만원, 8분위 446만원, 9분위 536만원, 10분위 843만원이 상한선으로 수술과 장기 재활이 겹치면 초과하는 경우가 많습니다. 퇴원 후 건강보험공단(☎ 1577-1000)에 사후 환급 신청을 챙기세요. 의료급여 수급 어르신은 본인부담 비율이 더 낮아 비용 절감 폭이 큽니다.',
     },
     {
       type: 'text',
@@ -207,7 +207,7 @@ const article: ContentItem = {
         '국가암검진: 위·대장·간·유방·자궁경부·폐 6종, 대상이면 무료 또는 본인부담 10%',
         '고령 수술 결정 기준: 나이가 아니라 심폐기능 등 전신 상태',
         '고관절 골절은 빠른 수술이 생존율을 높이고, 무릎·척추는 6개월 보존치료 먼저 시도',
-        '4대 수술 모두 건강보험 적용, 본인부담상한제로 초과 비용 환급 가능(연 90만~173만원 상한)',
+        '4대 수술 모두 건강보험 적용, 본인부담상한제로 초과 비용 환급 가능(소득에 따라 연 90만~843만원 상한)',
         '백내장은 단초점 렌즈 기준 건강보험 적용(30~80만원), 다초점 렌즈는 비급여(150~300만원)',
       ],
     },

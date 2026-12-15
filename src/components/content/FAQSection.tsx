@@ -1,8 +1,18 @@
+import { Fragment } from 'react';
 import type { FAQ } from '@/types/content';
 
 interface Props {
   items: FAQ[];
   title?: string;
+}
+
+/** 답변 속 내부 링크([[slug|텍스트]])를 <a>로 변환 (본문 ContentBody와 같은 문법) */
+function renderAnswer(text: string) {
+  return text.split(/(\[\[[a-z0-9-]+\|[^\]]+\]\])/).map((part, i) => {
+    const m = part.match(/^\[\[([a-z0-9-]+)\|([^\]]+)\]\]$/);
+    if (!m) return <Fragment key={i}>{part}</Fragment>;
+    return <a key={i} href={`/guide/${m[1]}/`}>{m[2]}</a>;
+  });
 }
 
 /**
@@ -50,7 +60,7 @@ export default function FAQSection({ items, title = '자주 묻는 질문' }: Pr
 
             {/* 답변 */}
             <dd className="border-t border-gray-100 px-5 pb-4 pt-3 text-gray-700">
-              {item.answer}
+              {renderAnswer(item.answer)}
             </dd>
           </details>
         ))}

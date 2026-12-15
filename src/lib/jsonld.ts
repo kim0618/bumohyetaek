@@ -126,7 +126,8 @@ export function buildFaqPageJsonLd(faqs: FAQ[]) {
       name: f.question,
       acceptedAnswer: {
         '@type': 'Answer',
-        text: f.answer,
+        // 내부 링크 [[slug|텍스트]]는 구조화 데이터에는 텍스트만 넣는다
+        text: f.answer.replace(/\[\[[a-z0-9-]+\|([^\]]+)\]\]/g, '$1'),
       },
     })),
   };

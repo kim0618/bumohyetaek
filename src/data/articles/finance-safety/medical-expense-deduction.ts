@@ -11,7 +11,7 @@ const article: ContentItem = {
   targetUser: 'family',
 
   createdAt: '2026-04-02',
-  updatedAt: '2026-11-17',
+  updatedAt: '2026-12-15',
   reviewStatus: 'current',
 
   summary:
@@ -83,7 +83,7 @@ const article: ContentItem = {
       heading: '공제 요건 - 부양가족 해당 여부 확인',
       items: [
         '부모님이 만 60세 이상이어야 기본공제 대상 (나이 요건)',
-        '부모님의 연간 소득금액이 100만 원 이하여야 함 (연금소득 516만 원 이하)',
+        '부모님의 연간 소득금액이 100만 원 이하여야 함 (다른 소득 없이 과세 대상 공적연금만 있으면 연 516만 원 이하)',
         '주민등록상 동거 여부는 무관 (실제 부양 사실이 중요)',
         '형제·자매 중 1명만 부양가족으로 등록 가능 (중복 공제 불가)',
         '부모님이 나이·소득 요건을 충족하지 못해도 자녀가 지출한 의료비는 공제 가능',
@@ -142,7 +142,7 @@ const article: ContentItem = {
   cautionNote:
     '의료비 세액공제 요건은 매년 세법 개정에 따라 바뀔 수 있습니다. 국세청 홈택스(hometax.go.kr)에서 최신 기준을 확인하세요.',
 
-  relatedSlugs: ['pension-tax-benefit-guide', 'retirement-budget-planning'],
+  relatedSlugs: ['pension-tax-benefit-guide', 'retirement-budget-planning', 'parents-dependent-deduction-year-end-tax'],
 };
 
 export default article;

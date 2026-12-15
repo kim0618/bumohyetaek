@@ -28,6 +28,7 @@ import retirementAssetOptionComparisonGuide from './retirement-asset-option-comp
 import retirementPreparationChecklistGuide from './retirement-preparation-checklist-guide';
 import giftTaxExemptionByRelationshipTable from './gift-tax-exemption-by-relationship-table';
 import noBinsoFuneralProcedureCostGuide from './no-binso-funeral-procedure-cost-guide';
+import parentsDependentDeductionYearEndTax from './parents-dependent-deduction-year-end-tax';
 
 export const financeSafetyArticles: ContentItem[] = [
   preventVoicePhishing,
@@ -58,4 +59,5 @@ export const financeSafetyArticles: ContentItem[] = [
   retirementPreparationChecklistGuide,
   giftTaxExemptionByRelationshipTable,
   noBinsoFuneralProcedureCostGuide,
+  parentsDependentDeductionYearEndTax,
 ];
