@@ -26,6 +26,22 @@ function BodyText({ text, className }: { text: string; className?: string }) {
 }
 
 /**
+ * 목록 항목처럼 <p>로 감싸지 않는 한 줄 텍스트에서 [[slug|텍스트]]를 링크로 바꾼다.
+ */
+function InlineText({ text }: { text: string }) {
+  const parts = text.split(/(\[\[[a-z0-9-]+\|[^\]]+\]\])/g);
+  if (parts.length === 1) return <>{text}</>;
+  return (
+    <>
+      {parts.map((part, k) => {
+        const m = part.match(/^\[\[([a-z0-9-]+)\|([^\]]+)\]\]$/);
+        return m ? <a key={k} href={`/guide/${m[1]}/`}>{m[2]}</a> : part;
+      })}
+    </>
+  );
+}
+
+/**
  * 글 본문 섹션 배열을 타입별로 렌더링.
  *
  * - text          → 제목 + 단락
@@ -85,7 +101,7 @@ function SectionBlock({
                   className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600"
                   aria-hidden="true"
                 />
-                <span className="flex-1">{item}</span>
+                <span className="flex-1"><InlineText text={item} /></span>
               </li>
             ))}
           </ul>
@@ -114,7 +130,7 @@ function SectionBlock({
                   {j + 1}
                 </span>
                 <span className={`flex-1 ${isChecklist ? 'pt-0.5 font-medium' : ''}`}>
-                  {item}
+                  <InlineText text={item} />
                 </span>
               </li>
             ))}
@@ -135,7 +151,7 @@ function SectionBlock({
             {items.map((item, j) => (
               <li key={j} className="flex items-start gap-2">
                 <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600" aria-hidden="true" />
-                <span>{item}</span>
+                <span><InlineText text={item} /></span>
               </li>
             ))}
           </ul>
@@ -155,7 +171,7 @@ function SectionBlock({
             {items.map((item, j) => (
               <li key={j} className="flex items-start gap-2">
                 <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-green-600" aria-hidden="true" />
-                <span>{item}</span>
+                <span><InlineText text={item} /></span>
               </li>
             ))}
           </ul>
@@ -175,7 +191,7 @@ function SectionBlock({
             {items.map((item, j) => (
               <li key={j} className="flex items-start gap-2">
                 <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-amber-500" aria-hidden="true" />
-                <span>{item}</span>
+                <span><InlineText text={item} /></span>
               </li>
             ))}
           </ul>
@@ -195,7 +211,7 @@ function SectionBlock({
             {items.map((item, j) => (
               <li key={j} className="flex items-start gap-2 font-medium">
                 <span className="shrink-0 text-blue-700" aria-hidden="true">✓</span>
-                <span>{item}</span>
+                <span><InlineText text={item} /></span>
               </li>
             ))}
           </ul>

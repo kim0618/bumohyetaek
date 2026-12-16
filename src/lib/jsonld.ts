@@ -159,7 +159,9 @@ export function buildHowToJsonLd(item: ContentItem): object | null {
   const title = item.seoTitle ?? item.title;
   const description = item.seoDescription ?? item.summary;
 
-  const steps = numberedSection.items.map((raw, idx) => {
+  const steps = numberedSection.items.map((rawItem, idx) => {
+    // 내부 링크 [[slug|텍스트]]는 구조화 데이터에는 텍스트만 넣는다
+    const raw = rawItem.replace(/\[\[[a-z0-9-]+\|([^\]]+)\]\]/g, '$1');
     const colonIdx = raw.indexOf(': ');
     const name =
       colonIdx > 0 && colonIdx <= 20
