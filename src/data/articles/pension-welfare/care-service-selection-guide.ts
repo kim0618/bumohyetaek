@@ -325,7 +325,7 @@ const article: ContentItem = {
   cautionNote:
     '이 글은 2026년 기준 정보를 종합해 작성되었습니다. 장기요양 급여 기준, 본인부담 비율, 등급별 한도액, 노인맞춤돌봄·긴급돌봄 지원 내용은 지역과 예산, 정책 변경에 따라 달라질 수 있으니 국민건강보험공단(☎ 1577-1000) 또는 보건복지상담센터(☎ 129)에서 최신 정보를 확인하세요.',
 
-  relatedSlugs: ['long-term-care-grade', 'ltci-short-term-care', 'ltci-welfare-equipment', 'nursing-hospital-monthly-cost-guide', 'nursing-care-integrated-ward-guide'],
+  relatedSlugs: ['long-term-care-grade', 'ltci-short-term-care', 'ltci-welfare-equipment', 'nursing-hospital-monthly-cost-guide', 'nursing-care-integrated-ward-guide', 'nursing-home-monthly-cost-2027'],
 
   relatedCalculator: {
     brand: siteConfig.calculatorSiteName,

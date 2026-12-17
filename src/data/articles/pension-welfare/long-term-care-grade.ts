@@ -11,7 +11,7 @@ const article: ContentItem = {
   targetUser: 'family',
 
   createdAt: '2025-02-01',
-  updatedAt: '2026-12-15',
+  updatedAt: '2026-12-17',
   reviewStatus: 'current',
   quizId: 'long-term-care',
 
@@ -113,14 +113,14 @@ const article: ContentItem = {
     {
       question: '등급을 받으면 비용은 얼마나 드나요?',
       answer:
-        '재가급여(방문요양 등)는 이용금액의 15%를 본인이 부담하고, 시설급여(요양원)는 20%를 부담합니다. 기초생활수급자는 면제 또는 경감됩니다. 예를 들어 3등급으로 월 한도액 1,528,200원을 모두 사용하면 본인부담금은 약 23만 원 수준입니다. 국민건강보험공단(☎ 1577-1000)에서 본인 상황에 맞는 비용을 미리 확인할 수 있습니다.',
+        '재가급여(방문요양 등)는 이용금액의 15%를 본인이 부담하고, 시설급여(요양원)는 20%를 부담합니다. 기초생활보장 의료급여 수급자는 본인부담이 없고, 그 밖의 감경 대상은 40%나 60%가 줄어듭니다. 예를 들어 3등급으로 월 한도액 1,528,200원을 모두 사용하면 본인부담금은 약 23만 원 수준입니다. 국민건강보험공단(☎ 1577-1000)에서 본인 상황에 맞는 비용을 미리 확인할 수 있습니다.',
     },
   ],
 
   cautionNote:
     '이 글은 2026년 기준 정보를 바탕으로 작성되었습니다. 등급 기준과 급여 내용은 변경될 수 있으니 신청 전 국민건강보험공단(1577-1000)에 확인하시기 바랍니다.',
 
-  relatedSlugs: ['ltci-short-term-care'],
+  relatedSlugs: ['ltci-short-term-care', 'nursing-home-monthly-cost-2027'],
   relatedCalculator: {
     brand: siteConfig.calculatorSiteName,
     name: '장기요양 본인부담금 계산기',

@@ -147,7 +147,7 @@ const article: ContentItem = {
   cautionNote:
     '이 글은 2026년 12월 10일에 확인한 국민건강보험법 시행령과 보건복지부·국민건강보험공단 자료를 바탕으로 합니다. 사례의 진료비·식대는 가정한 금액이니, 실제 청구액은 입원하려는 병원에서 항목별 견적을 받아 확인하시기 바랍니다. 선택입원군 등 환자군을 정하는 고시 원문은 확인하지 못했고, 시행령이 고시에 맡긴 내용을 심사평가원 자료와 복지부 공청회 자료로 확인했습니다.',
 
-  relatedSlugs: ['health-insurance-limit', 'long-term-care-grade', 'care-service-selection-guide', 'medical-aid-system', 'nursing-care-integrated-ward-guide'],
+  relatedSlugs: ['health-insurance-limit', 'long-term-care-grade', 'care-service-selection-guide', 'medical-aid-system', 'nursing-care-integrated-ward-guide', 'nursing-home-monthly-cost-2027'],
   relatedCalculator: {
     brand: siteConfig.calculatorSiteName,
     name: '본인부담상한제 환급금 계산기',

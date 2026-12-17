@@ -148,7 +148,7 @@ const article: ContentItem = {
   cautionNote:
     '의료비 세액공제 요건은 매년 세법 개정에 따라 바뀔 수 있습니다. 국세청 홈택스(hometax.go.kr)에서 최신 기준을 확인하세요.',
 
-  relatedSlugs: ['pension-tax-benefit-guide', 'retirement-budget-planning', 'parents-dependent-deduction-year-end-tax'],
+  relatedSlugs: ['pension-tax-benefit-guide', 'retirement-budget-planning', 'parents-dependent-deduction-year-end-tax', 'nursing-home-monthly-cost-2027'],
 };
 
 export default article;

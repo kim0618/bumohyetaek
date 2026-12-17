@@ -10,7 +10,7 @@ const article: ContentItem = {
   targetUser: 'both',
 
   createdAt: '2026-04-13',
-  updatedAt: '2026-11-25',
+  updatedAt: '2026-12-17',
   reviewStatus: 'current',
 
   summary:
@@ -98,7 +98,7 @@ const article: ContentItem = {
     {
       type: 'warning',
       heading: '입주 후 주의사항',
-      body: '공공임대주택은 전대(다른 사람에게 재임대)가 금지되며, 적발 시 퇴거 조치됩니다. 입주 후 소득·자산이 기준을 초과하면 임대료가 인상되거나 재계약이 거부될 수 있습니다. 실제로 거주하지 않고 오래 비워 두는 것도 계약 해지 사유가 될 수 있으니 장기간 집을 비울 때는 관리사무소에 미리 알려야 합니다. [[senior-housing-renovation|주택개조 지원]]과 [[housing-benefit|주거급여]]는 공공임대 입주 후에도 별도 신청 가능합니다.',
+      body: '공공임대주택은 전대(다른 사람에게 재임대)가 금지되며, 적발 시 퇴거 조치됩니다. 입주 후 소득·자산이 기준을 초과하면 임대료가 인상되거나 재계약이 거부될 수 있습니다. 실제로 거주하지 않고 오래 비워 두는 것도 계약 해지 사유가 될 수 있으니 장기간 집을 비울 때는 관리사무소에 미리 알려야 합니다. [[housing-benefit|주거급여]]의 임차료 지원은 공공임대 입주 후에도 신청할 수 있습니다. 다만 [[senior-housing-renovation|주택개조 지원]] 중 주거급여 수선유지급여는 자가 가구만 대상입니다.',
     },
   ],
 

@@ -43,6 +43,7 @@ import energyVoucherWinterUseGuide from './energy-voucher-winter-use-guide';
 import seniorJob2027RecruitmentGuide from './senior-job-2027-recruitment-guide';
 import nationalPensionStartAgeByBirthYear from './national-pension-start-age-by-birth-year';
 import veteransSurvivorCompensationTable from './veterans-survivor-compensation-table';
+import nursingHomeMonthlyCost2027 from './nursing-home-monthly-cost-2027';
 
 export const pensionWelfareArticles: ContentItem[] = [
   basicPensionApplication,
@@ -88,4 +89,5 @@ export const pensionWelfareArticles: ContentItem[] = [
   energyVoucherWinterUseGuide,
   seniorJob2027RecruitmentGuide,
   nationalPensionStartAgeByBirthYear,
+  nursingHomeMonthlyCost2027,
 ];
