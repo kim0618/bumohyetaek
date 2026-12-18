@@ -63,7 +63,7 @@ for (const [n, b] of Object.entries(IMGS)) await fs.writeFile(n, Buffer.from(b, 
 const p = await openTab('https://blog.naver.com/bumohyetaek?Redirect=Write&');
 await p.waitForTimeout(9000);
 const fl = p.frameLocator('#mainFrame');
-{{ const wf = p.frames().find(f => /PostWriteForm/.test(f.url())); if (!wf || !/blogId=bumohyetaek/.test(wf.url()) || !(await fl.locator('.se-documentTitle').count())) throw new Error('부모(bumohyetaek) 글쓰기 화면이 안 열림: Aside 네이버 로그인 계정 확인 필요'); }}
+{{ const wf = p.frames().find(f => /PostWriteForm/.test(f.url())); if (!/bumohyetaek/.test(p.url()) || !wf || !/blogId=bumohyetaek/.test(wf.url()) || !(await fl.locator('.se-documentTitle').count())) throw new Error('부모(bumohyetaek) 글쓰기 화면이 안 열림: Aside 네이버 로그인 계정 확인 필요'); }}
 const cancel = fl.locator('.se-popup-button-cancel');
 if (await cancel.count()) {{ await cancel.first().click(); console.log('복구 팝업 취소'); }}
 

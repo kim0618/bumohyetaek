@@ -77,9 +77,10 @@ Agent(general-purpose)에 폴더 경로, naverblog-rules.md, 큐 행, **이 파�
 cd ~/bumohyetaek/naverblog
 python3 build_publish.py <폴더> --dry      # check_post.py 먼저, 실패하면 publish.js 안 만듦
 cp <폴더>/publish.js /mnt/c/Users/jinsung/aside_tmp/bumo_<YYYYMMDD>.js
-cd /mnt/c/Users/jinsung && <aside.exe> repl --agent claude-code --title "부모 <MMDD> 드라이런" --file 'C:\Users\jinsung\aside_tmp\bumo_<YYYYMMDD>.js'
+cd /mnt/c/Users/jinsung && <aside.exe> repl --profile 076dfffe-dfce-4750-b489-eacba29b3f8e --agent claude-code --title "부모 <MMDD> 드라이런" --file 'C:\Users\jinsung\aside_tmp\bumo_<YYYYMMDD>.js'
 ```
 - aside.exe: `/mnt/c/Users/jinsung/AppData/Local/Aside/CLI/versions/win-x64/<버전>/aside.exe`(`ls`로 최신). stdin 파이프 금지.
+- **Aside 프로필(12/17~)**: 블로그마다 프로필이 나뉘어 있다(`aside.exe host profiles`: 부모 076dfffe…, 제이퍼 e137c914…, 폼다 1a793371…). repl에는 늘 `--profile <부모 id>`를 붙인다(preview_reserved.py도 붙여 둠). 프로필이 다른 블로그로 열리면 스크립트가 주소 검사로 멈춘다.
 - **Aside 로그인 계정**: 네이버 ID가 블로그마다 다르다. 스크립트가 bumohyetaek 글쓰기 화면이 아니면 "Aside 네이버 로그인 계정 확인 필요"로 멈춘다 → 사용자에게 Aside 브라우저에서 부모 블로그 ID로 로그인해 달라고 한다. 이 상태에선 제이퍼·폼다 글쓰기가 안 되니, 다른 대화가 제이퍼·폼다 예약 중이면 끝난 뒤에.
 - 카테고리 번호(12/10 드라이런 확인): categoryBtn_1 부모님 연금·복지, _2 부모님 건강·의료, _3 부모님 금융·안전. 스크립트는 이름으로 고른다.
 - 드라이런 출력에서 `검사 OK`, `줄 수 원고/편집기` 같음, 구성(text/image 번갈아 4장), 링크 전부, 발행설정(카테고리·태그 8·날짜·09:00·pre true) 확인. 통과하면 `--dry` 없이 다시 만들어 실행. 출력에 `예약 후 URL`이 있어야 예약된 것.
